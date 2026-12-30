@@ -23,6 +23,7 @@ export default function App() {
   const [showResume, setShowResume] = useState(false)
   const [copied, setCopied] = useState('')
   const [form, setForm] = useState({ name: '', email: '', message: '' })
+  const [formStatus, setFormStatus] = useState({ type: '', message: '' })
 
   useEffect(() => {
     if (theme === 'dark') {
@@ -69,13 +70,30 @@ export default function App() {
     }
   }
 
-  function handleSubmit(e) {
+  async function handleSubmit(e) {
     e.preventDefault()
-    const subject = encodeURIComponent(`DevOps Internship Inquiry — ${form.name.trim()}`)
-    const body = encodeURIComponent(
-      `Hi Ramesh,\n\n${form.message.trim()}\n\n${form.name.trim()}\n${form.email.trim()}`,
-    )
-    window.location.href = `mailto:${PROFILE.email}?subject=${subject}&body=${body}`
+    setFormStatus({ type: 'loading', message: 'Sending message...' })
+
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(form),
+      })
+      const result = await response.json()
+
+      if (!response.ok) {
+        throw new Error(result.error || 'Unable to send your message.')
+      }
+
+      setForm({ name: '', email: '', message: '' })
+      setFormStatus({ type: 'success', message: 'Message sent successfully.' })
+    } catch (error) {
+      setFormStatus({
+        type: 'error',
+        message: error instanceof Error ? error.message : 'Unable to send your message.',
+      })
+    }
   }
 
   return (
@@ -401,10 +419,18 @@ export default function App() {
                   />
                 </label>
                 <div className="form-footer">
-                  <button type="submit" className="btn btn-primary">
-                    Open Email Draft
+                  <button
+                    type="submit"
+                    className="btn btn-primary"
+                    disabled={formStatus.type === 'loading'}
+                  >
+                    {formStatus.type === 'loading' ? 'Sending...' : 'Send Message'}
                   </button>
-                  <span className="form-hint">Uses your default email client</span>
+                  {formStatus.message && (
+                    <span className={`form-hint form-status-${formStatus.type}`}>
+                      {formStatus.message}
+                    </span>
+                  )}
                 </div>
               </form>
             </div>

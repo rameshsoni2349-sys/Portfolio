@@ -674,6 +674,22 @@
   color: var(--muted);
 }
 
+.form-status-success {
+  color: #15803d;
+}
+
+.form-status-error {
+  color: #b91c1c;
+}
+
+[data-theme='dark'] .form-status-success {
+  color: #86efac;
+}
+
+[data-theme='dark'] .form-status-error {
+  color: #fca5a5;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
