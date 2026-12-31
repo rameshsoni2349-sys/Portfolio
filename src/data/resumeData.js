@@ -5,17 +5,15 @@ export const RESUME_DOWNLOAD_NAME = 'Ramesh_Soni_Resume.pdf'
 export const PROFILE = {
   name: 'Ramesh Soni',
   fullName: 'Ramesh Sadashiv Soni',
-  role: 'DevOps & Cloud · Computer Science',
-  location: 'Gujarat, India',
-  status: 'Available for DevOps internships',
+  role: '· Computer Science student learning DevOps, React, ML and Data analyst',
+  status: 'Available for internships',
   email: 'rameshsoni2349@gmail.com',
   phone: '+91 7304091901',
   phoneHref: 'tel:+917304091901',
-  // Add URLs below when ready; links render automatically once set.
   githubUrl: 'https://github.com/rameshsoni2349-sys',
   linkedinUrl: 'https://www.linkedin.com/in/ramesh701b/',
   tagline:
-    'I build, containerize, and deploy reliable web and ML applications using Docker, CI/CD, Linux, and AWS.',
+    'I build and deploy ML apps like a Heart Disease Prediction app on Streamlit, containerized with Docker. Currently exploring DevOps and React',
   about: [
     'Computer Science undergraduate (5th semester, B.Sc. CS at Dolat Usha Institute, VNSGU) focused on DevOps engineering, containerization, and practical cloud deployment. I care about turning code that works locally into repeatable, version-controlled builds that ship cleanly.',
     'Recently shipped a Heart Disease Prediction web app end-to-end — from training the Scikit-learn model and wrapping it in Streamlit to containerizing with Docker and deploying on Streamlit Cloud. Outside project work, I practice CI/CD automation across GitHub Actions, GitLab CI, and Jenkins alongside AWS (EC2, S3, IAM), Terraform, Ansible, and Grafana monitoring.',
@@ -49,9 +47,8 @@ export const PROJECTS = [
       'Managed source code with Git and GitHub using structured branching, commits, and version-controlled releases.',
     ],
     tags: ['Python', 'Streamlit', 'Scikit-learn', 'Docker', 'GitHub'],
-    // Add project URLs below to activate clickable links.
-    liveUrl: '',
-    sourceUrl: '',
+    liveUrl: 'https://heart-disease-prediction2499.streamlit.app/',
+    sourceUrl: 'https://github.com/rameshsoni2349-sys/Heart-Disease-Prediction.git',
   },
 ]
 

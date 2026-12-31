@@ -111,7 +111,6 @@ export default function App() {
           <div className="container">
             <div className="hero-inner">
               <p className="hero-meta">
-                <span>{PROFILE.location}</span>
                 {PROFILE.status && (
                   <>
                     <span className="dot" aria-hidden="true">·</span>
@@ -162,7 +161,7 @@ export default function App() {
                     <a href={PROFILE.linkedinUrl} target="_blank" rel="noreferrer">
                       LinkedIn
                     </a>
-                  </>
+                  </> 
                 )}
               </div>
             </div>
@@ -259,11 +258,6 @@ export default function App() {
                       </span>
                     ))}
                   </div>
-                  {!project.liveUrl && !project.sourceUrl && (
-                    <span className="project-note">
-                      Hosted on Streamlit Cloud · Source on GitHub
-                    </span>
-                  )}
                 </div>
               </article>
             ))}
