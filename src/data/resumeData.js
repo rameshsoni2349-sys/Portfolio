@@ -12,8 +12,8 @@ export const PROFILE = {
   phone: '+91 7304091901',
   phoneHref: 'tel:+917304091901',
   // Add URLs below when ready; links render automatically once set.
-  githubUrl: '',
-  linkedinUrl: '',
+  githubUrl: 'https://github.com/rameshsoni2349-sys',
+  linkedinUrl: 'https://www.linkedin.com/in/ramesh701b/',
   tagline:
     'I build, containerize, and deploy reliable web and ML applications using Docker, CI/CD, Linux, and AWS.',
   about: [
