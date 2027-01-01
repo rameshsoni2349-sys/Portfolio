@@ -1,4 +1,4 @@
-pipelines{
+pipeline {
     agent any
 
     environment{
@@ -14,7 +14,7 @@ pipelines{
 
         stage('Test'){
             steps{
-                bat 'skipping test -- no test script found'
+                echo 'skipping test -- no test script found'
             }
         }
 
