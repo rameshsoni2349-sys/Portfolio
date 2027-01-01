@@ -13,7 +13,7 @@ export const PROFILE = {
   githubUrl: 'https://github.com/rameshsoni2349-sys',
   linkedinUrl: 'https://www.linkedin.com/in/ramesh701b/',
   tagline:
-    'I ram build and deploy ML apps like a Heart Disease Prediction app on Streamlit, containerized with Docker. Currently exploring DevOps and React',
+    'I build and deploy ML apps like a Heart Disease Prediction app on Streamlit, containerized with Docker. Currently exploring DevOps and React',
   about: [
     'Computer Science undergraduate (5th semester, B.Sc. CS at Dolat Usha Institute, VNSGU) focused on DevOps engineering, containerization, and practical cloud deployment. I care about turning code that works locally into repeatable, version-controlled builds that ship cleanly.',
     'Recently shipped a Heart Disease Prediction web app end-to-end — from training the Scikit-learn model and wrapping it in Streamlit to containerizing with Docker and deploying on Streamlit Cloud. Outside project work, I practice CI/CD automation across GitHub Actions, GitLab CI, and Jenkins alongside AWS (EC2, S3, IAM), Terraform, Ansible, and Grafana monitoring.',
