@@ -3,6 +3,9 @@ pipeline {
 
     environment{
         VERCEL_TOKEN = credentials('vercel_token')
+        VERCEL_ORG_ID = credentials('vercel_orgid')
+        VERCEL_PROJECT_ID = credentials('vercel_projectid')
+
     }
 
     stages{
