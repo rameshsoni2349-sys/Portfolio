@@ -338,7 +338,7 @@ export default function App() {
             <div className="contact-layout">
               <div className="contact-info">
                 <p className="contact-intro">
-                  Interested in connecting about DevOps internships, containerization, or cloud projects? Reach out directly or send a short note.
+                  Interested in connecting about DevOps internships, React, or Data analyst? Reach out directly or send a short note.
                 </p>
 
                 <div className="contact-stack">
